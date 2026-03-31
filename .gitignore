@@ -1,0 +1,63 @@
+./# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# =========================
+# Virtual Environment
+# =========================
+venv/
+env/
+.venv/
+
+# =========================
+# Environment Variables
+# =========================
+.env
+.env.*
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# Build / Distribution
+# =========================
+build/
+dist/
+*.egg-info/
+
+# =========================
+# Database / Data Files
+# =========================
+*.sqlite3
+*.db
+
+# =========================
+# Project Specific
+# =========================
+
+# Ignore chat data (runtime generated)
+backend/data/chat.txt
+
+# Ignore cache/temp files
+*.tmp
+*.cache
